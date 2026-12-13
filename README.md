@@ -1,4 +1,4 @@
-# Campus Workspace (IIUC CSE-2340 Mini Project 5 & 6)
+# Campus Workspace 
 
 A React single-page application (SPA) for IIUC students to register and sign in using their institutional `@ac.bd` email address, verify their email, and manage personal study notes stored in Cloud Firestore. Built with Vite, React, React Router, Tailwind CSS v4, ShadCN/ui, and Firebase.
 
