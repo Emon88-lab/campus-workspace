@@ -1,4 +1,4 @@
-# Campus Workspace — Institutional React SPA & Cloud Notes
+# Campus Workspace
 
 A lightweight, secure, and responsive online academic workspace built with **React**, **Vite**, **ShadCN/ui**, **Firebase Authentication**, and **Cloud Firestore**. Designed for university students (`@ac.bd` domain) to manage personal study notes in an isolated cloud environment.
 
